@@ -27,13 +27,13 @@ app.use(
 
 
 // ROUTES
-app.use('/api/users', userRoutes);
-app.use('/api', categoryRoutes);
-app.use('/api', stationRoutes);
-app.use('/api/barcode', barcodeRoutes);
-app.use('/api/checklist', checklistRoutes);
-app.use('/api/productProcess', productProcessRoutes);
-app.use('/api/ngproduct', ngproductRoutes);
+app.use('/api2/users', userRoutes);
+app.use('/api2', categoryRoutes);
+app.use('/api2', stationRoutes);
+app.use('/api2/barcode', barcodeRoutes);
+app.use('/api2/checklist', checklistRoutes);
+app.use('/api2/productProcess', productProcessRoutes);
+app.use('/api2/ngproduct', ngproductRoutes);
 
 
 

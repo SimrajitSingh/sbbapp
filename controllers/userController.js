@@ -41,7 +41,7 @@ export const loginUser = (req, res) => {
         username: userData.username,
         userId:   userData.userId,
         plant:    userData.plant,
-        role:     roleLabelMap[userData.roleCode] || 'user'  // ✅ 'user', 'superadmin' etc.
+        role:     roleLabelMap[userData.roleCode] || 'user'  //  'user', 'superadmin' etc.
       };
 
       req.session.user = user;

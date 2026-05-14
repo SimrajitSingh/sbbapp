@@ -42,11 +42,15 @@ export const saveNGProduct = async (req, res) => {
 
   } catch (error) {
 
-    console.error("Error saving NG product:", error);
+     console.error("Error saving NG product:", error);
+  console.error("Error message:", error.message);  // ✅ add this
+  console.error("Error code:", error.code);         // ✅ add this
+  console.error("SQL:", error.sql);                 // ✅ add this
 
-    return res.status(500).json({
-      success: false,
-      message: "Server error while saving NG product"
+  return res.status(500).json({
+    success: false,
+    message: "Server error while saving NG product",
+    error: error.message  // ✅ temporarily return error message
     });
 
   }
